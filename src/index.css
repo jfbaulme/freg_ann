@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* DSFR - Charte de l'État Palette */
+  --color-bleu-france: #000091;
+  --color-bleu-france-hover: #1212ff;
+  --color-bleu-france-active: #2323ff;
+  --color-bleu-france-975: #f5f5fe;
+  --color-bleu-france-950: #ececfe;
+  --color-bleu-france-925: #e3e3fd;
+  --color-rouge-marianne: #e1000f;
+  --color-gris-50: #161616;
+  --color-gris-200: #3a3a3a;
+  --color-gris-425: #666666;
+  --color-gris-625: #929292;
+  --color-gris-850: #dddddd;
+  --color-gris-900: #e5e5e5;
+  --color-gris-925: #eeeeee;
+  --color-gris-950: #f6f6f6;
+  --color-succes: #18753c;
+  --color-succes-fond: #e8f5ec;
+  --color-avertissement: #b34000;
+  --color-avertissement-fond: #fff2eb;
+  --color-erreur: #ce0500;
+  --color-erreur-fond: #fff1f1;
+}
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #161616;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: #f6f6f6;
+  color: #161616;
+  line-height: 1.5;
+}
+
+/* Official DSFR-style visible keyboard focus outline */
+:focus-visible {
+  outline: 2px solid #0a76f6;
+  outline-offset: 2px;
+}
+
+/* DSFR crisp select chevron */
+select.dsfr-select {
+  appearance: none;
+  background-color: #eeeeee;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23161616' stroke-width='2' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1rem;
+  box-shadow: inset 0 -2px 0 0 #3a3a3a;
+  padding-right: 2.5rem;
+}
+
+select.dsfr-select:hover:not(:disabled) {
+  background-color: #e5e5e5;
+}
+
+select.dsfr-select:disabled {
+  background-color: #f6f6f6;
+  box-shadow: inset 0 -2px 0 0 #dddddd;
+  color: #929292;
+  cursor: not-allowed;
+}
+
+input.dsfr-input {
+  background-color: #eeeeee;
+  box-shadow: inset 0 -2px 0 0 #3a3a3a;
+}
+
+input.dsfr-input:hover:not(:disabled) {
+  background-color: #e5e5e5;
+}
+
+.dsfr-shadow {
+  box-shadow: 0 2px 6px 0 rgba(0, 0, 18, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

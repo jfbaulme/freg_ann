@@ -1,0 +1,191 @@
+Champ actuel,Devenir
+Civilité,Garder
+Nom,Anonymiser
+Prénom,Anonymiser
+Nom naiss.,Anonymiser
+Prénoms,Anonymiser
+Identité vérifiée ?,Supprimer
+Sexe,Garder
+Date naiss.,Garder
+Pays naiss.,Garder
+Commune naiss.,Garder
+Insee commune naiss.,Garder
+Dép.naiss.,Garder
+Groupe nation.,Garder
+INA reçu,Supprimer
+INA saisi,Supprimer
+INE,Supprimer
+Identif.interne,Supprimer
+RNIE,Supprimer
+Id Siecle,Supprimer
+Boursier Luciole,Garder
+Etat,Supprimer
+Num dem.immat.att.,Supprimer
+Situa.fam.,Supprimer
+App.décédé ?,Garder
+Ligne 1 adr.,Supprimer
+Ligne 2 adr.,Garder
+Ligne 3 adr.,Garder
+Ligne 4 adr.,Garder
+Ligne 5 adr.,Garder
+Ligne 6 adr.,Garder
+Ligne 7 adr.,Garder
+C.Postal,Garder
+INSEE com.adr.,Garder
+INSEE pays adr.,Garder
+Tél1,Supprimer
+Type tél1,Supprimer
+Genre tél1,Supprimer
+Tél2,Supprimer
+Type tél2,Supprimer
+Genre tél2,Supprimer
+Tél3,Supprimer
+Type tél3,Supprimer
+Genre tél3,Supprimer
+Tél4,Supprimer
+Type tél4,Supprimer
+Genre tél4,Supprimer
+Mail,Supprimer
+Info contact,Supprimer
+SMS ?,Supprimer
+Com.coord. ?,Supprimer
+IBAN,Supprimer
+BIC,Supprimer
+Banque,Supprimer
+Bureau,Supprimer
+Règlement,Supprimer
+Resp.lui-même ?,Garder
+Statut,Garder
+Resp.Lég1 : lien resp.,Garder
+Resp.Lég1 : civilité,Garder
+Resp.Lég1 : nom,Anonymiser
+Resp.Lég1 : prénom,Anonymiser
+Resp.Lég1 : nom naiss.,Anonymiser
+Resp.Lég1 : intit.struct.,Supprimer
+Resp.Lég1 : situa. pro.,Garder
+Resp.Lég1 : CSP,Garder
+Resp.Lég1 : groupe SP,Garder
+Resp.Lég1 : situa. fam.,Supprimer
+Resp.Lég1 : décédé ?,Supprimer
+Resp.Lég1 : date màj,Supprimer
+Resp.Lég1 : UAI màj,Garder
+Resp.Lég1 : ligne 1 adr,Supprimer
+Resp.Lég1 : ligne 2 adr,Garder
+Resp.Lég1 : ligne 3 adr,Garder
+Resp.Lég1 : ligne 4 adr,Garder
+Resp.Lég1 : ligne 5 adr,Garder
+Resp.Lég1 : ligne 6 adr,Garder
+Resp.Lég1 : ligne 7 adr,Garder
+Resp.Lég1 : CP,Garder
+Resp.Lég1 : INSEE com.,Garder
+Resp.Lég1 :  INSEE pays,Garder
+Resp.Lég1 : tél1,Supprimer
+Resp.Lég1 : type tél1,Supprimer
+Resp.Lég1 : genre tél1,Supprimer
+Resp.Lég1 : tél2,Supprimer
+Resp.Lég1 : type tél2,Supprimer
+Resp.Lég1 : genre tél2,Supprimer
+Resp.Lég1 : tél3,Supprimer
+Resp.Lég1 : type tél3,Supprimer
+Resp.Lég1 : genre tél3,Supprimer
+Resp.Lég1 : tél4,Supprimer
+Resp.Lég1 : type tél4,Supprimer
+Resp.Lég1 : genre tél4,Supprimer
+Resp.Lég1 : mail,Supprimer
+Resp.Lég1 : SMS ?,Supprimer
+Resp.Lég1 : com.coord ?,Supprimer
+Resp.Lég1 : IBAN,Supprimer
+Resp.Lég1 : BIC,Supprimer
+Resp.Lég1 : Banque,Supprimer
+Resp.Lég1 : Bureau,Supprimer
+Resp.Lég1 : Règlement,Supprimer
+Resp.Lég2 : lien resp.,Garder
+Resp.Lég2 : civilité,Garder
+Resp.Lég2 : nom,Anonymiser
+Resp.Lég2 : prénom,Anonymiser
+Resp.Lég2 : nom naiss.,Anonymiser
+Resp.Lég2 : intit.struct.,Supprimer
+Resp.Lég2 : situa. pro.,Garder
+Resp.Lég2 : CSP,Garder
+Resp.Lég2 : groupe SP,Garder
+Resp.Lég2 : situa. fam.,Supprimer
+Resp.Lég2 : décédé ?,Supprimer
+Resp.Lég2 : date màj,Supprimer
+Resp.Lég2 : UAI màj,Garder
+Resp.Lég2 : ligne 1 adr,Supprimer
+Resp.Lég2 : ligne 2 adr,Garder
+Resp.Lég2 : ligne 3 adr,Garder
+Resp.Lég2 : ligne 4 adr,Garder
+Resp.Lég2 : ligne 5 adr,Garder
+Resp.Lég2 : ligne 6 adr,Garder
+Resp.Lég2 : ligne 7 adr,Garder
+Resp.Lég2 : CP,Garder
+Resp.Lég2 : INSEE com.,Garder
+Resp.Lég2 :  INSEE pays,Garder
+Resp.Lég2 : tél1,Supprimer
+Resp.Lég2 : type tél1,Supprimer
+Resp.Lég2 : genre tél1,Supprimer
+Resp.Lég2 : tél2,Supprimer
+Resp.Lég2 : type tél2,Supprimer
+Resp.Lég2 : genre tél2,Supprimer
+Resp.Lég2 : tél3,Supprimer
+Resp.Lég2 : type tél3,Supprimer
+Resp.Lég2 : genre tél3,Supprimer
+Resp.Lég2 : tél4,Supprimer
+Resp.Lég2 : type tél4,Supprimer
+Resp.Lég2 : genre tél4,Supprimer
+Resp.Lég2 : mail,Supprimer
+Resp.Lég2 : SMS ?,Supprimer
+Resp.Lég2 : com.coord ?,Supprimer
+Resp.Lég2 : IBAN,Supprimer
+Resp.Lég2 : BIC,Supprimer
+Resp.Lég2 : Banque,Supprimer
+Resp.Lég2 : Bureau,Supprimer
+Resp.Lég2 : Règlement,Supprimer
+Hors MAA app ?,Garder
+Section admin.,Garder
+Class.admin,Garder
+Libellé class.admin,Garder
+Section réf.,Garder
+Support formation,Garder
+Formation,Garder
+Code division,Garder
+Libellé division,Garder
+Date entrée formation,Garder
+Date sortie formation,Garder
+Date entrée étab.,Garder
+Date sortie étab.,Garder
+Motif de sortie,Garder
+Sortie prématurée ?,Garder
+Redoublant ?,Garder
+Dispensé EPS ?,Garder
+Pré-apprenti ?,Garder
+UAI administrative,Garder
+UAI code département,Garder
+UAI lib. Département,Garder
+UAI code région,Garder
+UAI libellé région,Garder
+UAI code RNE,Garder
+UAI opérationnelle,Garder
+Régime courant,Garder
+LV1,Garder
+Type d'enseign. LV1,Garder
+LV2,Garder
+Type d'enseign. LV2,Garder
+Lib.court diplôme élevé,Garder
+Lib.moyen diplôme élevé,Garder
+An.obten. diplôme élevé,Garder
+Antér.préc. : année sco.,Garder
+Antér.préc. : statut app,Garder
+Antér.préc. : étab.,Garder
+Antér.préc. : CP com.étab.,Garder
+Antér.préc. : pays étab.,Garder
+Antér.préc. : MEF,Garder
+Dernier étab. EA,Garder
+Antér.N-1 : statut app,Garder
+Antér.N-1 : étab.,Garder
+Antér.N-1 : CP com.étab.,Garder
+Antér.N-1 : pays étab.,Garder
+Antér.N-1 : MEF,Garder
+Liste Enseign.Facultatifs,Garder
+SELO,Garder

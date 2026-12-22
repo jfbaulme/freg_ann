@@ -1,0 +1,8 @@
+{
+  "name": "Remix Fregata Tri \u0026 Anonymisation année en cours",
+  "description": "Application conforme à la charte de l\u0027État pour le tri, l\u0027anonymisation et l\u0027analyse des effectifs issus des exports CSV Fregata (UTF-16).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
