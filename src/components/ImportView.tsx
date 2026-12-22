@@ -120,7 +120,7 @@ export function ImportView({
           République française · Liberté, Égalité, Fraternité
         </p>
         <h1 className="mt-2 max-w-3xl text-3xl font-bold tracking-tight text-gris-50 sm:text-4xl [text-wrap:balance]">
-          Tri et anonymisation des données Fregata
+          Tri et anonymisation des données Fregata - Année en cours
         </h1>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-gris-425">
           <span className="inline-flex items-center gap-1.5 text-succes font-medium">
